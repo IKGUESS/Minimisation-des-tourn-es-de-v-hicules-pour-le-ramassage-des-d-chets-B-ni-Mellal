@@ -1,0 +1,35 @@
+# Fichiers de données volumineux (à ignorer si possible)
+*.xlsx
+*.pdf
+
+# Ou si vous voulez les garder mais ignorer d'autres :
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.pyc
+
+# Environnements virtuels
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
+# Résultats générés
+output/
+results/
